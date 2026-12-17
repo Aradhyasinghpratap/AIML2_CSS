@@ -1,0 +1,35 @@
+.container{
+    height: 400px;
+    width: 600px;
+    margin: auto;
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.outer{
+    border: 2px solid black;
+    height: 450px;
+    width: 700px;
+    padding: 10px;
+}
+
+.inner{
+    display:inline-block;
+    height: 250px;
+    width: 150px;
+    padding: 10px;
+    margin: auto;
+    border: 2px solid black;
+    text-align: center;
+}
+.inner1{
+    background-color: lightblue;
+}
+
+.inner2{
+    background-color: darkorchid;
+}
+
+.inner3{
+    background-color: lightgreen;
+}

@@ -1,0 +1,7 @@
+.outer{
+    box-sizing: border-box;
+    height: 200px;
+    width: 300px;
+    margin: 5px;
+    border: 2px dashed rgb(153, 161, 244);
+}
